@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Application Form</title>
+    <link rel="stylesheet" href="form.css">
+</head>
+<body>
+    <div class="main" style="border: 1px solid black;padding:2%;width:50%;margin-left: 25%;box-shadow: 0 4px 12px rgba(0,0,0,0.2);">
+        <div class="head">
+            <h2>PASSPORT APPLICATION FORM</h2>
+            <h3>Government of India, Ministry of External Affairs</h3>
+            <p>Please read the Passport Instruction Booklet carefully before filling the form. Furnishing of incorrect
+                information/suppression of information would lead to rejection of application and would attract penal
+                provisions as prescribed marked with (*) are mandatory to fill.</p>
+        </div>
+        <form action="">
+            <div>
+                <p class="heading"><b>Service Required</b></p>
+                <label for="apply">Applying for *</label>
+                <input type="text" name="apply" style="width:35%;"><br>
+                <label for="option">Type of Application *</label>
+                <input type="radio" name="option">Normal
+                <input type="radio" name="option">Talkal <br>
+                <label for="option2">Type of Passport Booklet *</label>
+                <input type="radio" name="option2">36 Pages
+                <input type="radio" name="option2">60 Pages <br>
+            </div>
+            <div>
+                <p class="heading"><b>ApplicationDetails</b></p>
+                <label for="name">Applicant's Given Name (Given Name means First Name followed by middle name (if
+                    any))*</label>
+                <input type="text" name="name" style="width:100%"> <br>
+                <label for="lname">Surname</label>
+                <input type="text" name="lname" style="width:100%"> <br>
+                <label for="gender">Gender *</label>
+                <input type="text" name="gender"><br>
+                <label for="other">Are you known by any other names(aliases)?*</label>
+                <input type="radio" name="other">Yes
+                <input type="radio" name="other">No <br>
+                <label for="change">Have you ever changed your name?*</label>
+                <input type="radio" name="change">Yes
+                <input type="radio" name="change">No <br>
+                <label for="dob">Date of Birth(DD/MM/YYYY) *</label>
+                <input type="text"> <br>
+            </div>
+            <div>
+                <p class="heading"><b>Place Of Birth</b></p>
+                <label for="pob">is your Place of Birth out of India?*</label>
+                <input type="radio" name="pob">Yes
+                <input type="radio" name="pob">No <br>
+                <label for="area">Village or Town or City *</label>
+                <input type="text" name="area"> <br>
+                <label for="martial">Martial Status *</label>
+                <input type="text" name="martial">
+                <label for="citi">Citizenship of India by *</label>
+                <input type="text" name="citi"><br>
+                <label for="pan">PAN(if available)</label>
+                <input type="text" name="pan">
+                <label for="voter">Voter ID (if available)</label>
+                <input type="text" name="voter ID"><br>
+                <label for="Emlpoy">Employment Type *</label>
+                <input type="text" name="Employ" style="width:100%">
+                <label for="parent">Is either of your parent(in case of minor)/spouse ,a government servant? *</label>
+                <input type="radio" name="parent">Yes
+                <input type="radio" name="parent">No <br>
+                <label for="edu">Educational Qualification *</label>
+                <input type="text" name="edu">
+                <label for="ecr">Are you eligible for Non-ECR category?</label>
+                <select name="" id="">
+                    <option value="Yes">Yes</option>
+                    <option value="No">No</option>
+                </select><br>
+                <label for="mark">Visible Distinguishing Mark</label>
+                <input type="text" name="mark">
+                <label for="aadhaaar">Aadhaar Number</label>
+                <input type="text" name="aadhaaar">
+                <div>
+                    <p style="border: 2px outset black;font-size: 12px;">
+                        I, the holder of above mentioned Aadhaar Number, hereby give my consent to Passport Seva to
+                        obtain my Aadhaar Number, Name and Fingerprint/Iris for authentication with UIDAI. I have no
+                        objection using my identity and biometric information for validation with Aadhaar (CIDR)
+                        database only for the purpose of authentication. <br>
+                        <label for="agree">I agree</label>
+                        <input type="checkbox" name="agree">Yes
+                        <input type="checkbox" name="agree">No
+                    </p>
+                </div>
+            </div>
+            <div>
+                <p class="heading">Family Details(Father/Mother/Legal Guardian details; at least one is mandatory.) *</p>
+                <label for="fanme">Father's Given Name(Given Nmae means First Name followed by Middle Name(if any))</label>
+                <input type="text" name="fanme" style="width:100%;">
+                <label for="sname">Surname</label>
+                <input type="text" name="sname" style="width: 100%;">
+            </div>
+            <div><center><button type="submit" style="color:rgb(18, 18, 18);border:0;background-color:gray;border-radius: 3px;padding: 0.5em;">Submit</button>
+                <button type="reset" style="color:rgb(18, 18, 18);border:0;background-color:gray;border-radius: 3px;padding: 0.5em;">Reset</button></center>
+                </div>
+        </form>
+    </div>
+</body>
+</html>
